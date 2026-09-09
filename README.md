@@ -6,17 +6,17 @@
 
 ## 1. Скачай скилл
 
-1. Открой репозиторий на GitHub: `https://github.com/emak-bit/KUtext`
-2. Нажми **Code → Download ZIP**
-3. Распакуй архив
+**Свежая версия** — с главной репозитория: [github.com/emak-bit/KUtext](https://github.com/emak-bit/KUtext) → **Code → Download ZIP**.
 
-Внутри должна быть папка `KUtext` с файлом `SKILL.md` и остальными файлами скилла.
+**Конкретная версия** (чтобы откатиться) — на странице [Releases](https://github.com/emak-bit/KUtext/releases): скачай `KUtext-vX.Y.Z.zip`. В архиве сразу папка скилла.
 
 Если клонируешь через терминал:
 
 ```bash
 git clone https://github.com/emak-bit/KUtext.git
 ```
+
+Скилл лежит в `.cursor/skills/KUtext/`.
 
 ## 2. Положи папку в Cursor
 
@@ -40,6 +40,7 @@ KUtext/
 ├── SKILL.md
 ├── voice.md
 ├── glossary.md
+├── brand-naming.md
 ├── numbers.md
 ├── locales.md
 ├── channel-email.md
@@ -81,3 +82,21 @@ KUtext/
 /KUtext
 Тема и прехедер письма: первый депозит зачислен, 5 000 RUB.
 ```
+
+## Версии
+
+Каждая публикация — git-тег и [GitHub Release](https://github.com/emak-bit/KUtext/releases). Так можно откатиться, не копаясь в истории коммитов.
+
+- Текущая: **v1.1.0**
+- Предыдущая: [v1.0.0](https://github.com/emak-bit/KUtext/releases/tag/v1.0.0) — снимок от 21 августа 2026
+
+**Откатиться.** На странице нужного релиза скачай `KUtext-vX.Y.Z.zip`, распакуй и замени папку `~/.cursor/skills/KUtext/`. Перезапусти Cursor.
+
+Если репозиторий уже склонирован:
+
+```bash
+git fetch --tags
+git checkout v1.0.0
+```
+
+Потом скопируй `.cursor/skills/KUtext/` в `~/.cursor/skills/KUtext/`. Чтобы снова быть на свежей версии: `git checkout main`.
